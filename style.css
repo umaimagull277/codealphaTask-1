@@ -1,0 +1,71 @@
+/* General body styling */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #f8f9fa, #e9ecef);
+    text-align: center;
+    margin: 0;
+    padding: 50px;
+}
+
+/* Flashcard container */
+.flashcard {
+    background-color: #ffffff;
+    border-radius: 15px;
+    box-shadow: 0 8px 16px rgba(0,0,0,0.2);
+    padding: 40px 30px;
+    width: 350px;
+    margin: auto;
+    transition: transform 0.3s;
+}
+
+.flashcard:hover {
+    transform: translateY(-5px);
+}
+
+/* Question text */
+#question {
+    font-size: 22px;
+    font-weight: bold;
+    margin-bottom: 20px;
+    color: #343a40;
+}
+
+/* Answer text */
+#answer {
+    font-size: 20px;
+    margin-bottom: 20px;
+    color: #495057;
+}
+
+/* Buttons styling */
+button {
+    margin: 8px;
+    padding: 12px 22px;
+    font-size: 16px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background 0.3s, transform 0.2s;
+}
+
+
+#showAnswer {
+    background-color: #0d6efd;
+    color: white;
+}
+#prev, #next {
+    background-color: #6c757d;
+    color: white;
+}
+#addCard {
+    background-color: #198754;
+    color: white;
+}
+
+/* Hover effect */
+button:hover {
+    transform: scale(1.05);
+    opacity: 0.9;
+}
+
+
